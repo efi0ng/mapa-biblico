@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24T12:45:09Z",
+ "generated": "2026-12-09T19:00:07Z",
  "church": "CMB La Floresta · Cali",
  "books": [
   {
@@ -9803,6 +9803,731 @@
      "v2": 12,
      "sec": "Oración Final",
      "sum": "La Palabra de Dios es viva y eficaz"
+    }
+   ]
+  },
+  {
+   "id": "20261125_Ayuno",
+   "date": "2026-11-25",
+   "series": "Ayuno",
+   "title": "Conocer al Dios de la Biblia: escogidos para alabanza de su gloria",
+   "page": "sermones/20261125_Ayuno.html",
+   "refs": [
+    {
+     "b": "Col",
+     "c": 2,
+     "v1": 10,
+     "v2": 10,
+     "sec": "Cómo Usted Conoció a Dios Determina Cómo Vive",
+     "sum": "Cristo es la cabeza de todo principado y potestad"
+    },
+    {
+     "b": "Phil",
+     "c": 4,
+     "v1": 13,
+     "v2": 13,
+     "sec": "El Camino que Dios Preparó",
+     "sum": "Todo lo puedo en Cristo que me fortalece"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 3,
+     "v2": 3,
+     "sec": "Efesios 1: Bendecidos, Escogidos y Perdonados",
+     "sum": "Dios nos bendijo con toda bendición espiritual en los lugares celestiales en Cristo"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 4,
+     "v2": 4,
+     "sec": "Efesios 1: Bendecidos, Escogidos y Perdonados",
+     "sum": "Dios nos escogió en Cristo antes de la fundación del mundo para ser santos y sin mancha"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 5,
+     "v2": 6,
+     "sec": "Efesios 1: Bendecidos, Escogidos y Perdonados",
+     "sum": "Nos predestinó para ser adoptados hijos suyos para alabanza de la gloria de su gracia"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 7,
+     "v2": 7,
+     "sec": "Efesios 1: Bendecidos, Escogidos y Perdonados",
+     "sum": "En Cristo tenemos redención por su sangre y el perdón de pecados según las riquezas de su gracia"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 8,
+     "v2": 8,
+     "sec": "Efesios 1: Bendecidos, Escogidos y Perdonados",
+     "sum": "Dios hizo sobreabundar su gracia en toda sabiduría e inteligencia"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 9,
+     "v2": 10,
+     "sec": "Efesios 1: Bendecidos, Escogidos y Perdonados",
+     "sum": "Dios dio a conocer el misterio de su voluntad de reunir todas las cosas en Cristo"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 11,
+     "v2": 11,
+     "sec": "Efesios 1: Bendecidos, Escogidos y Perdonados",
+     "sum": "En Cristo tuvimos herencia, predestinados conforme al propósito de Dios"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 12,
+     "v2": 12,
+     "sec": "Efesios 1: Bendecidos, Escogidos y Perdonados",
+     "sum": "Somos para alabanza de su gloria los que primeramente esperábamos en Cristo"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 13,
+     "v2": 13,
+     "sec": "Efesios 1: Bendecidos, Escogidos y Perdonados",
+     "sum": "Quienes oyeron la palabra de verdad y creyeron fueron sellados con el Espíritu Santo de la promesa"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 14,
+     "v2": 14,
+     "sec": "Efesios 1: Bendecidos, Escogidos y Perdonados",
+     "sum": "El Espíritu Santo es las arras de nuestra herencia hasta la redención de la posesión adquirida"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 15,
+     "v2": 16,
+     "sec": "La Oración de Pablo: Conocer a Dios tal como Es",
+     "sum": "Pablo da gracias y hace memoria de los creyentes en sus oraciones por su fe y su amor"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 17,
+     "v2": 17,
+     "sec": "La Oración de Pablo: Conocer a Dios tal como Es",
+     "sum": "Pablo ora para que Dios dé espíritu de sabiduría y de revelación en el conocimiento de Él"
+    },
+    {
+     "b": "Isa",
+     "c": 53,
+     "v1": 5,
+     "v2": 5,
+     "sec": "Oración: Heredar Sanidad, Libertad, Paz y Prosperidad",
+     "sum": "Cristo llevó el castigo que nos trajo la paz y por su llaga fuimos curados"
+    },
+    {
+     "b": "2Cor",
+     "c": 8,
+     "v1": 9,
+     "v2": 9,
+     "sec": "Oración: Heredar Sanidad, Libertad, Paz y Prosperidad",
+     "sum": "Jesús siendo rico se hizo pobre para que fuéramos enriquecidos con su pobreza"
+    },
+    {
+     "b": "John",
+     "c": 8,
+     "v1": 36,
+     "v2": 36,
+     "sec": "Oración: Heredar Sanidad, Libertad, Paz y Prosperidad",
+     "sum": "Si el Hijo nos libera, somos verdaderamente libres"
+    }
+   ]
+  },
+  {
+   "id": "20261129_Culto",
+   "date": "2026-11-29",
+   "series": "Culto",
+   "title": "La autoridad que sirve",
+   "page": "sermones/20261129_Culto.html",
+   "refs": [
+    {
+     "b": "Eph",
+     "c": 4,
+     "v1": 22,
+     "v2": 24,
+     "sec": "Renovar la Mente para Vivir como Nueva Criatura",
+     "sum": "Despojarse del viejo hombre viciado por deseos engañosos, renovarse en el espíritu de la mente y vestirse del nuevo hombre creado según Dios en justicia y santidad de la verdad"
+    },
+    {
+     "b": "Gal",
+     "c": 5,
+     "v1": 22,
+     "v2": 23,
+     "sec": "Renovar la Mente para Vivir como Nueva Criatura",
+     "sum": "El fruto del Espíritu que se manifiesta cuando se vive conforme a la nueva naturaleza"
+    },
+    {
+     "b": "Matt",
+     "c": 20,
+     "v1": 25,
+     "v2": 25,
+     "sec": "El Patrón del Mundo: La Autoridad como Pirámide",
+     "sum": "Los gobernantes de las naciones se enseñorean de ellas y los grandes ejercen potestad sobre ellas"
+    },
+    {
+     "b": "Matt",
+     "c": 20,
+     "v1": 26,
+     "v2": 27,
+     "sec": "El Patrón del Reino: La Autoridad que Sirve",
+     "sum": "Entre los discípulos no será así: quien quiera ser grande será servidor y quien quiera ser el primero será siervo"
+    },
+    {
+     "b": "Matt",
+     "c": 20,
+     "v1": 28,
+     "v2": 28,
+     "sec": "Oración: Servir a Hijos, Cónyuge, Empresa y Nación",
+     "sum": "El Hijo del Hombre vino a servir y a dar su vida en rescate por muchos"
+    },
+    {
+     "b": "1Tim",
+     "c": 3,
+     "v1": 4,
+     "v2": 4,
+     "sec": "La Autoridad en el Hogar: Gobernar Es Proveer y Servir",
+     "sum": "El que gobierna bien su casa, presidiendo, proveyendo y cuidando de los suyos"
+    },
+    {
+     "b": "1Pet",
+     "c": 5,
+     "v1": 2,
+     "v2": 3,
+     "sec": "El Ministro Verdadero: Servir y Ser Ejemplo",
+     "sum": "Apacentar la grey de Dios voluntariamente, sin ganancia deshonesta ni señorío, siendo ejemplos de la grey"
+    },
+    {
+     "b": "Rom",
+     "c": 12,
+     "v1": 2,
+     "v2": 2,
+     "sec": "Oración: Servir a Hijos, Cónyuge, Empresa y Nación",
+     "sum": "La voluntad de Dios es buena, agradable y perfecta, y se conoce renovando la mente"
+    }
+   ]
+  },
+  {
+   "id": "20261202_Ayuno",
+   "date": "2026-12-02",
+   "series": "Ayuno",
+   "title": "Bendecidos en Cristo: la herencia y la esperanza del creyente",
+   "page": "sermones/20261202_Ayuno.html",
+   "refs": [
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 3,
+     "v2": 3,
+     "sec": "Dios lo Preparó Todo Antes de la Fundación del Mundo",
+     "sum": "Dios nos bendijo con toda bendición espiritual en los lugares celestiales en Cristo"
+    },
+    {
+     "b": "John",
+     "c": 10,
+     "v1": 10,
+     "v2": 10,
+     "sec": "Dios lo Preparó Todo Antes de la Fundación del Mundo",
+     "sum": "El ladrón viene a matar, robar y destruir, pero Jesús vino para que tengamos vida en abundancia"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 4,
+     "v2": 5,
+     "sec": "Dios lo Preparó Todo Antes de la Fundación del Mundo",
+     "sum": "Dios nos escogió en Cristo antes de la fundación del mundo para ser santos y sin mancha, y nos predestinó para ser sus hijos"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 6,
+     "v2": 6,
+     "sec": "Dios lo Preparó Todo Antes de la Fundación del Mundo",
+     "sum": "Para alabanza de la gloria de su gracia, con la cual nos hizo aceptos en el Amado"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 7,
+     "v2": 7,
+     "sec": "Perdonados: Los Demonios No Tienen Autoridad sobre el Creyente",
+     "sum": "En Cristo tenemos redención por su sangre, el perdón de pecados según las riquezas de su gracia"
+    },
+    {
+     "b": "Rom",
+     "c": 3,
+     "v1": 24,
+     "v2": 24,
+     "sec": "Perdonados: Los Demonios No Tienen Autoridad sobre el Creyente",
+     "sum": "Somos justificados gratuitamente por su gracia mediante la redención que es en Cristo Jesús"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 8,
+     "v2": 8,
+     "sec": "Perdonados: Los Demonios No Tienen Autoridad sobre el Creyente",
+     "sum": "La gracia sobreabundó para con nosotros en toda sabiduría e inteligencia"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 9,
+     "v2": 9,
+     "sec": "El Misterio de su Voluntad: Reunir Todas las Cosas en Cristo",
+     "sum": "Dios nos dio a conocer el misterio de su voluntad según su beneplácito"
+    },
+    {
+     "b": "Heb",
+     "c": 6,
+     "v1": 13,
+     "v2": 14,
+     "sec": "El Misterio de su Voluntad: Reunir Todas las Cosas en Cristo",
+     "sum": "Dios, al no tener a nadie mayor, juró por sí mismo a Abraham que lo bendeciría"
+    },
+    {
+     "b": "Gen",
+     "c": 22,
+     "v1": 16,
+     "v2": 17,
+     "sec": "El Misterio de su Voluntad: Reunir Todas las Cosas en Cristo",
+     "sum": "Dios juró por sí mismo bendecir y multiplicar a Abraham"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 10,
+     "v2": 10,
+     "sec": "El Misterio de su Voluntad: Reunir Todas las Cosas en Cristo",
+     "sum": "Dios reunirá todas las cosas en Cristo en la dispensación del cumplimiento de los tiempos"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 11,
+     "v2": 11,
+     "sec": "Herencia: Somos Hijos e Hijas de Dios",
+     "sum": "En Cristo tuvimos herencia, predestinados conforme al propósito del que hace todas las cosas"
+    },
+    {
+     "b": "Heb",
+     "c": 1,
+     "v1": 5,
+     "v2": 5,
+     "sec": "Herencia: Somos Hijos e Hijas de Dios",
+     "sum": "Dios nunca dijo a ningún ángel \"mi hijo eres tú\""
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 12,
+     "v2": 13,
+     "sec": "Sellados con el Espíritu Santo: Las Arras de Nuestra Herencia",
+     "sum": "Quienes oyeron la palabra de verdad y creyeron fueron sellados con el Espíritu Santo de la promesa"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 14,
+     "v2": 14,
+     "sec": "Sellados con el Espíritu Santo: Las Arras de Nuestra Herencia",
+     "sum": "El Espíritu Santo es las arras de nuestra herencia hasta la redención de la posesión adquirida"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 15,
+     "v2": 16,
+     "sec": "Amor entre los Santos y Oración por la Iglesia",
+     "sum": "Pablo da gracias y ora por los santos al oír de su fe y su amor"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 17,
+     "v2": 17,
+     "sec": "Pedir Sabiduría, Revelación y Entendimiento",
+     "sum": "Pablo pide que Dios dé espíritu de sabiduría y de revelación en su conocimiento"
+    },
+    {
+     "b": "Acts",
+     "c": 2,
+     "v1": 1,
+     "v2": 4,
+     "sec": "Pedir Sabiduría, Revelación y Entendimiento",
+     "sum": "Pasaje de Pentecostés que algunos aíslan para enseñar que las lenguas son la señal del bautismo del Espíritu"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 18,
+     "v2": 18,
+     "sec": "Testimonio: \"Pídeme Entendimiento\"",
+     "sum": "Alumbrados los ojos del entendimiento, para saber la esperanza del llamamiento y las riquezas de la herencia en los santos"
+    },
+    {
+     "b": "Rom",
+     "c": 8,
+     "v1": 16,
+     "v2": 16,
+     "sec": "Testimonio: \"Pídeme Entendimiento\"",
+     "sum": "El Espíritu mismo da testimonio a nuestro espíritu de que somos hijos de Dios"
+    },
+    {
+     "b": "2Cor",
+     "c": 5,
+     "v1": 17,
+     "v2": 17,
+     "sec": "La Esperanza a la que Fuimos Llamados: Combatir la Indignidad",
+     "sum": "Si alguno está en Cristo, es nueva criatura; las cosas viejas pasaron"
+    },
+    {
+     "b": "Matt",
+     "c": 5,
+     "v1": 39,
+     "v2": 39,
+     "sec": "La Esperanza a la que Fuimos Llamados: Combatir la Indignidad",
+     "sum": "No resistir al que es malo y poner la otra mejilla"
+    },
+    {
+     "b": "Jer",
+     "c": 29,
+     "v1": 11,
+     "v2": 11,
+     "sec": "Dios Preparó Todo para Nuestro Bien: Cuando Falla la Fe o la Obediencia",
+     "sum": "Dios tiene pensamientos de paz y no de mal para dar el fin que esperamos"
+    },
+    {
+     "b": "Eph",
+     "c": 2,
+     "v1": 6,
+     "v2": 6,
+     "sec": "Oración y Ministración: Autoridad, Paz y Sanidad",
+     "sum": "Dios nos hizo sentar en los lugares celestiales con Cristo Jesús"
+    },
+    {
+     "b": "1Pet",
+     "c": 2,
+     "v1": 9,
+     "v2": 9,
+     "sec": "Oración y Ministración: Autoridad, Paz y Sanidad",
+     "sum": "Fuimos llamados de las tinieblas a su luz admirable"
+    },
+    {
+     "b": "Rom",
+     "c": 8,
+     "v1": 11,
+     "v2": 11,
+     "sec": "Oración y Ministración: Autoridad, Paz y Sanidad",
+     "sum": "El Espíritu que levantó a Jesús de los muertos vivificará nuestros cuerpos mortales"
+    },
+    {
+     "b": "Isa",
+     "c": 53,
+     "v1": 5,
+     "v2": 5,
+     "sec": "Oración y Ministración: Autoridad, Paz y Sanidad",
+     "sum": "El castigo de nuestra paz fue sobre Cristo y por su llaga fuimos curados"
+    },
+    {
+     "b": "2Cor",
+     "c": 10,
+     "v1": 5,
+     "v2": 5,
+     "sec": "Oración y Ministración: Autoridad, Paz y Sanidad",
+     "sum": "Llevamos cautivo todo pensamiento a la obediencia a Cristo"
+    },
+    {
+     "b": "Luke",
+     "c": 10,
+     "v1": 19,
+     "v2": 19,
+     "sec": "Oración y Ministración: Autoridad, Paz y Sanidad",
+     "sum": "Jesús da autoridad para hollar serpientes y escorpiones y sobre toda fuerza del enemigo"
+    },
+    {
+     "b": "Phil",
+     "c": 4,
+     "v1": 7,
+     "v2": 7,
+     "sec": "Oración y Ministración: Autoridad, Paz y Sanidad",
+     "sum": "La paz de Dios, que sobrepasa todo entendimiento, guardará el corazón y los pensamientos"
+    },
+    {
+     "b": "1Pet",
+     "c": 2,
+     "v1": 24,
+     "v2": 24,
+     "sec": "Oración y Ministración: Autoridad, Paz y Sanidad",
+     "sum": "Por la herida de Cristo fuimos sanados"
+    },
+    {
+     "b": "John",
+     "c": 8,
+     "v1": 36,
+     "v2": 36,
+     "sec": "Oración y Ministración: Autoridad, Paz y Sanidad",
+     "sum": "Si el Hijo nos libera, somos verdaderamente libres"
+    },
+    {
+     "b": "2Cor",
+     "c": 9,
+     "v1": 7,
+     "v2": 7,
+     "sec": "Avisos y Advertencia sobre Diciembre",
+     "sum": "Dios ama al dador alegre"
+    },
+    {
+     "b": "1Sam",
+     "c": 2,
+     "v1": 30,
+     "v2": 30,
+     "sec": "Avisos y Advertencia sobre Diciembre",
+     "sum": "Dios honra a los que le honran"
+    },
+    {
+     "b": "Rom",
+     "c": 10,
+     "v1": 14,
+     "v2": 15,
+     "sec": "Avisos y Advertencia sobre Diciembre",
+     "sum": "Nadie puede creer sin oír ni oír sin quien predique, ni predicar sin ser enviado"
+    },
+    {
+     "b": "Matt",
+     "c": 18,
+     "v1": 19,
+     "v2": 19,
+     "sec": "Avisos y Advertencia sobre Diciembre",
+     "sum": "Si dos se ponen de acuerdo en la tierra para pedir algo, el Padre lo hará"
+    }
+   ]
+  },
+  {
+   "id": "20261206_Culto",
+   "date": "2026-12-06",
+   "series": "Culto",
+   "title": "El principio de autoridad en el hogar: funciones y servicio",
+   "page": "sermones/20261206_Culto.html",
+   "refs": [
+    {
+     "b": "Gal",
+     "c": 5,
+     "v1": 19,
+     "v2": 21,
+     "sec": "Conversión Inconclusa y Renovación de la Mente",
+     "sum": "Las obras de la carne, entre ellas ira, pleitos, contiendas y enemistades, que impiden heredar el reino de Dios"
+    },
+    {
+     "b": "Eph",
+     "c": 4,
+     "v1": 22,
+     "v2": 24,
+     "sec": "Conversión Inconclusa y Renovación de la Mente",
+     "sum": "Despojarse del viejo hombre, renovarse en el espíritu de la mente y vestirse del nuevo hombre creado en justicia y santidad de la verdad"
+    },
+    {
+     "b": "Prov",
+     "c": 23,
+     "v1": 7,
+     "v2": 7,
+     "sec": "Conversión Inconclusa y Renovación de la Mente",
+     "sum": "Cual es el pensamiento del hombre en su corazón, tal es él"
+    },
+    {
+     "b": "Matt",
+     "c": 20,
+     "v1": 25,
+     "v2": 28,
+     "sec": "La Autoridad Bíblica Es Servicio, No Señorío",
+     "sum": "Entre los discípulos no debe ser como en el mundo: quien quiera ser grande sea servidor y el primero sea siervo de todos"
+    },
+    {
+     "b": "Luke",
+     "c": 22,
+     "v1": 25,
+     "v2": 26,
+     "sec": "La Autoridad Bíblica Es Servicio, No Señorío",
+     "sum": "Los reyes de las naciones se enseñorean y son llamados bienhechores, pero entre los discípulos el mayor debe ser como el que sirve"
+    },
+    {
+     "b": "1Cor",
+     "c": 11,
+     "v1": 3,
+     "v2": 3,
+     "sec": "No Se Obedece a Dios Según el Mérito del Otro",
+     "sum": "Cristo es la cabeza de todo varón, el varón es la cabeza de la mujer y Dios la cabeza de Cristo"
+    },
+    {
+     "b": "Gen",
+     "c": 1,
+     "v1": 27,
+     "v2": 27,
+     "sec": "Igual Dignidad, Diferentes Funciones",
+     "sum": "Dios creó al hombre a su imagen, varón y hembra los creó, con la misma dignidad"
+    },
+    {
+     "b": "1Pet",
+     "c": 3,
+     "v1": 7,
+     "v2": 7,
+     "sec": "Las Funciones del Varón y de la Mujer en el Hogar",
+     "sum": "La mujer es vaso más frágil y el varón debe honrarla y tratarla con conocimiento"
+    },
+    {
+     "b": "Prov",
+     "c": 14,
+     "v1": 1,
+     "v2": 1,
+     "sec": "Cuando No Hay Acuerdo: la Mujer Sabia y la Sujeción",
+     "sum": "La mujer sabia edifica su casa, pero la necia con sus manos la derriba"
+    },
+    {
+     "b": "Gen",
+     "c": 2,
+     "v1": 18,
+     "v2": 18,
+     "sec": "Cuando No Hay Acuerdo: la Mujer Sabia y la Sujeción",
+     "sum": "Dios hizo a la mujer como ayuda idónea para el varón"
+    },
+    {
+     "b": "Eph",
+     "c": 5,
+     "v1": 22,
+     "v2": 22,
+     "sec": "Cuando No Hay Acuerdo: la Mujer Sabia y la Sujeción",
+     "sum": "Las casadas deben sujetarse voluntariamente a sus maridos como al Señor"
+    },
+    {
+     "b": "Eph",
+     "c": 3,
+     "v1": 14,
+     "v2": 15,
+     "sec": "Oración Final",
+     "sum": "De Dios toma nombre toda familia en los cielos y en la tierra"
+    }
+   ]
+  },
+  {
+   "id": "20261209_Ayuno",
+   "date": "2026-12-09",
+   "series": "Ayuno",
+   "title": "La supereminente grandeza del poder de Dios",
+   "page": "sermones/20261209_Ayuno.html",
+   "refs": [
+    {
+     "b": "Eph",
+     "c": 2,
+     "v1": 8,
+     "v2": 10,
+     "sec": "Dignos por Gracia, No por Mérito",
+     "sum": "Somos salvos por gracia mediante la fe, no por obras, y fuimos creados para buenas obras que Dios preparó de antemano"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 3,
+     "v2": 14,
+     "sec": "Lectura de Efesios 1: Bendecidos, Escogidos y Aceptos",
+     "sum": "Dios nos bendijo con toda bendición espiritual, nos escogió antes de la fundación del mundo, nos hizo aceptos en el Amado y nos selló con el Espíritu Santo como arras de nuestra herencia"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 15,
+     "v2": 19,
+     "sec": "Lectura de Efesios 1: Bendecidos, Escogidos y Aceptos",
+     "sum": "Pablo ora para que Dios dé espíritu de sabiduría y revelación, alumbre los ojos del entendimiento y nos haga conocer la esperanza, la herencia y la supereminente grandeza de su poder"
+    },
+    {
+     "b": "Eph",
+     "c": 1,
+     "v1": 19,
+     "v2": 20,
+     "sec": "La Supereminente Grandeza de Su Poder",
+     "sum": "La supereminente grandeza de su poder para con los que creemos es la misma con que levantó a Cristo de entre los muertos"
+    },
+    {
+     "b": "Eph",
+     "c": 2,
+     "v1": 1,
+     "v2": 5,
+     "sec": "La Supereminente Grandeza de Su Poder",
+     "sum": "Estando muertos en delitos y pecados, Dios nos dio vida juntamente con Cristo por su gran amor y gracia"
+    },
+    {
+     "b": "Col",
+     "c": 1,
+     "v1": 13,
+     "v2": 13,
+     "sec": "Testimonio del Pastor",
+     "sum": "Dios nos libró de la potestad de las tinieblas y nos trasladó al reino de su amado Hijo"
+    },
+    {
+     "b": "1Pet",
+     "c": 2,
+     "v1": 9,
+     "v2": 9,
+     "sec": "Testimonio del Pastor",
+     "sum": "Dios nos llamó de las tinieblas a su luz admirable"
+    },
+    {
+     "b": "1Pet",
+     "c": 2,
+     "v1": 24,
+     "v2": 24,
+     "sec": "El Peligro de Ignorar Este Poder: Seguir en la Religión",
+     "sum": "Cristo llevó nuestros pecados en su cuerpo en la cruz para que por su herida fuésemos sanados"
+    },
+    {
+     "b": "Rom",
+     "c": 8,
+     "v1": 37,
+     "v2": 37,
+     "sec": "El Peligro de Ignorar Este Poder: Seguir en la Religión",
+     "sum": "En todas las cosas somos más que vencedores por medio de Aquel que nos amó"
+    },
+    {
+     "b": "Isa",
+     "c": 53,
+     "v1": 5,
+     "v2": 5,
+     "sec": "Oración y Ministración: Paz, Sanidad y Restauración",
+     "sum": "El castigo de nuestra paz fue sobre Él y por su llaga fuimos curados"
+    },
+    {
+     "b": "Phil",
+     "c": 4,
+     "v1": 7,
+     "v2": 7,
+     "sec": "Oración y Ministración: Paz, Sanidad y Restauración",
+     "sum": "La paz de Dios, que sobrepasa todo entendimiento, guarda nuestros corazones y pensamientos en Cristo Jesús"
+    },
+    {
+     "b": "1John",
+     "c": 3,
+     "v1": 8,
+     "v2": 8,
+     "sec": "Oración y Ministración: Paz, Sanidad y Restauración",
+     "sum": "El Hijo de Dios apareció para deshacer las obras del diablo"
     }
    ]
   }
